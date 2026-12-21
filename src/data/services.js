@@ -1,0 +1,67 @@
+export const services = [
+  {
+    id: 'web',
+    title: 'Web application development',
+    icon: 'bi-window',
+    description: 'Responsive web experiences designed around clear user journeys and maintainable components.',
+    includes: [
+      'Responsive page and component development',
+      'Vue-based frontend implementation',
+      'Form and interface interactions',
+    ],
+    useCases: 'Portfolios, internal tools, dashboards, and small business websites.',
+    technologies: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Bootstrap'],
+  },
+  {
+    id: 'api',
+    title: 'Backend and REST API development',
+    icon: 'bi-braces',
+    description: 'Structured backend services that expose application data through clear API contracts.',
+    includes: [
+      'API endpoint implementation',
+      'Request validation and data models',
+      'Integration-ready service structure',
+    ],
+    useCases: 'Application backends, CRUD systems, and service integrations.',
+    technologies: ['ASP.NET Core', 'C#', 'Entity Framework Core'],
+  },
+  {
+    id: 'desktop',
+    title: 'Desktop application development',
+    icon: 'bi-display',
+    description: 'Windows desktop application interfaces with a focus on predictable workflows.',
+    includes: [
+      'WPF interface development',
+      'MVVM-oriented organization',
+      'Application workflow implementation',
+    ],
+    useCases: 'Academic tools, administrative utilities, and desktop productivity software.',
+    technologies: ['C#', 'WPF', 'MVVM'],
+  },
+  {
+    id: 'database',
+    title: 'Database design and integration',
+    icon: 'bi-database',
+    description: 'Organized data models and application integration for reliable data workflows.',
+    includes: [
+      'Relational data modeling',
+      'Entity Framework integration',
+      'Query and persistence workflows',
+    ],
+    useCases: 'Data-driven applications and management systems.',
+    technologies: ['SQL Server', 'SQLite', 'Entity Framework Core'],
+  },
+  {
+    id: 'android',
+    title: 'Android application development',
+    icon: 'bi-phone',
+    description: 'Developing functional Android applications with intuitive interfaces, practical features, and maintainable code.',
+    includes: [
+      'Android UI and page development',
+      'Mobile navigation and user interactions',
+      'Local data storage and application logic',
+    ],
+    useCases: 'Personal mobile apps, student projects, and small-scale business applications.',
+    technologies: ['C#', '.NET MAUI', 'SQLite'],
+  },
+];
