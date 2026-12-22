@@ -174,7 +174,7 @@ async function submit() {
           <span class="live-dot"></span>
           <div>
             <strong>{{ profile.availability }}</strong>
-            <p>Availability is managed in <code>src/data/profile.js</code>.</p>
+            <!--<p>Availability is managed in <code>src/data/profile.js</code>.</p>-->
           </div>
         </div>
       </aside>
